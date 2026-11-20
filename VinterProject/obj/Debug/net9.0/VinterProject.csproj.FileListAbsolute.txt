@@ -1,0 +1,15 @@
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\bin\Debug\net9.0\VinterProject.exe
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\bin\Debug\net9.0\VinterProject.deps.json
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\bin\Debug\net9.0\VinterProject.runtimeconfig.json
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\bin\Debug\net9.0\VinterProject.dll
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\bin\Debug\net9.0\VinterProject.pdb
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.AssemblyInfoInputs.cache
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.AssemblyInfo.cs
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.csproj.CoreCompileInputs.cache
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.sourcelink.json
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.dll
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\refint\VinterProject.dll
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.pdb
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\VinterProject.genruntimeconfig.cache
+C:\Users\herman.ahlman\Documents\Prpr2\VinterProject\VinterProject\obj\Debug\net9.0\ref\VinterProject.dll
