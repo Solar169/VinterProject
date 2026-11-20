@@ -1,5 +1,5 @@
 Player p1 = new Player();
-Card c1 = new Card();
+Card c1 = new Sun();
 c1.Use(p1);
 
 Console.WriteLine(p1.Score);

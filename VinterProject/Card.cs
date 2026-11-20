@@ -1,9 +1,10 @@
 public class Card
 {
+    public float x;
+    public float y;
     public void Use(Player target)
     {
-        target.Points += 10;
-        target.Mult += 1.1f;
+        target.Points += x;
+        target.Mult += y;
     }
-
 }
