@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VinterProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29c2ab89a3a53403bddd89aecb2edfe1e7aaba84")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b2ec6ed25f253125186cb12f8b14890abf169c13")]
 [assembly: System.Reflection.AssemblyProductAttribute("VinterProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VinterProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

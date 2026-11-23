@@ -1,8 +1,8 @@
-
-
 public class Sun: Card
 {
-    public float x = 10;
-
-    public float y = 0;
+    public Sun()
+    {
+        x += 10;
+        y += 0;
+    }
 }

@@ -4,7 +4,7 @@ public class Player
 
     private float _points;
 
-    private float _mult;
+    private float _mult = 1;
 
    public float Score
    {
