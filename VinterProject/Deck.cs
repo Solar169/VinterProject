@@ -9,15 +9,18 @@ public class Deck
 
     public void NewDeck()
     {
-        for (int i = 0; i < DeckSize; i++)
+        int i;
+        for (i = 0; i < DeckSize; i++)
         {
+
+
+
             int newCard = Random.Shared.Next(1,4);
 
             DeckOrder.Add(newCard);
 
             if (newCard == 1)
             {
-                // Sun c1 = new Sun();
                 Console.WriteLine("added the sun card");
             }
 
