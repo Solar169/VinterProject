@@ -9,6 +9,7 @@ while (x ==1)
     Console.WriteLine(d1.DeckOrder[i]);
     if (d1.DeckOrder[i] == 1)
     {
+        
         Sun c1 = new Sun();
         c1.Use(p1);
     }
