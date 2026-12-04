@@ -2,7 +2,7 @@ using System.Runtime.CompilerServices;
 
 public class Deck
 {
-    public int DeckSize = 3;
+    public int DeckSize = 10;
 
     public List<int> DeckOrder = [];
     // 1 = sun, 2 = star, 3 = death

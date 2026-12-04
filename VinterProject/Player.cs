@@ -1,22 +1,11 @@
 public class Player
 {
-    private float _score;
+    private float _score = 0;
 
-    private float _points;
+    private float _points = 0;
 
     private float _mult = 1;
 
-   public float Score
-   {
-      get
-      {
-         return _points*_mult;
-      }
-      set
-      {
-         _score = value;
-      }
-   }
 
    public float Points
    {
@@ -42,6 +31,31 @@ public class Player
       {
          _mult = value;
       }
+   }
+      public float Score
+   {
+      get
+      {
+         return _score + _points*_mult;
+      }
+      set
+      {
+         _score += value;
+      }
+   }
+
+   public void showScore()
+   {
+      
+      Console.WriteLine($"your score is: {Score}");
+   }
+   public void showPoints()
+   {
+      Console.WriteLine($"your points are: {_points}");
+   }
+   public void showMult()
+   {
+      Console.WriteLine($"your mult is: {_mult}");
    }
 
 

@@ -1,7 +1,7 @@
 Player p1 = new Player();
 Deck d1 = new Deck();
 int x = 1;
-while (x ==1)
+while (x <= 3)
 {
     d1.NewDeck();
     for (int i = 0; i < d1.DeckSize; i++)
@@ -21,6 +21,7 @@ while (x ==1)
     else if (d1.DeckOrder[i] == 3)
     {
         Death c1 = new Death();
+        c1.Invoke();
         c1.Use(p1);
     }
     
@@ -29,9 +30,10 @@ while (x ==1)
 Console.ReadLine();
 x++;
 }
-Console.WriteLine(p1.Score);
-Console.WriteLine(p1.Points);
-Console.WriteLine(p1.Mult);
+p1.showMult();
+p1.showPoints();
+p1.showScore();
+
 
 
 
