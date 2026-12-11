@@ -1,12 +1,12 @@
 Player p1 = new Player();
 Deck d1 = new Deck();
-int x = 1;
-while (x <= 3)
+
+while (p1.Round >= 0)
 {
     d1.NewDeck();
     for (int i = 0; i < d1.DeckSize; i++)
 {
-    Console.WriteLine(d1.DeckOrder[i]);
+    // Console.WriteLine(d1.DeckOrder[i]);
     if (d1.DeckOrder[i] == 1)
     {
         
@@ -29,11 +29,9 @@ while (x <= 3)
 
 }
 Console.ReadLine();
-x++;
+p1.roundEnd(p1);
 }
-p1.showMult();
-p1.showPoints();
-p1.showScore();
+p1.showStats();
 
 
 

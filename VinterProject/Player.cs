@@ -1,14 +1,20 @@
 public class Player
 {
-    private float _score = 0;
+    private float _score;
 
-    private float _points = 0;
+    private float _points;
 
     private float _mult = 1;
 
     private int _invoke = 3;
 
+    private int _round = 3; 
 
+    public int Round
+   {
+      get{return _round;}
+      set{_round = value;}
+   }
 
     public int Invokes
    {
@@ -52,6 +58,12 @@ public class Player
       }
    }
 
+
+   public void roundEnd(Player target)
+   {
+      target.Round -= 1;
+   }
+
    public void showScore()
    {
       
@@ -63,6 +75,13 @@ public class Player
    }
    public void showMult()
    {
+      Console.WriteLine($"your mult is: {_mult}");
+   }
+
+   public void showStats()
+   {
+      Console.WriteLine($"your score is: {Score}");
+      Console.WriteLine($"your points are: {_points}");
       Console.WriteLine($"your mult is: {_mult}");
    }
 
