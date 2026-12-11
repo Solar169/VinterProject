@@ -6,7 +6,15 @@ public class Player
 
     private float _mult = 1;
 
+    private int _invoke = 3;
 
+
+
+    public int Invokes
+   {
+      get{return _invoke;}
+      set{_invoke = value;}
+   }
    public float Points
    {
       get

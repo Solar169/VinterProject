@@ -8,6 +8,10 @@ public class Death: Card
     }
     public void Invoke()
     {
+        
         y+= 1.2f;
+        z+=1;
+        
+        
     }
 }

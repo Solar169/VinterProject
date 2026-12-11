@@ -22,6 +22,7 @@ while (x <= 3)
     {
         Death c1 = new Death();
         c1.Invoke();
+        c1.Invoke_Used(p1);
         c1.Use(p1);
     }
     
