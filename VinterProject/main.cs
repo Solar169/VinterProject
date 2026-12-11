@@ -29,6 +29,7 @@ while (p1.Round >= 0)
 
 }
 Console.ReadLine();
+Console.Clear();
 p1.roundEnd(p1);
 }
 p1.showStats();
